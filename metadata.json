@@ -1,0 +1,6 @@
+{
+  "name": "Rania Khan Signature Salon",
+  "description": "Luxury beauty, bridal artistry, and professional grooming services at Soha Mall, Faisalabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
