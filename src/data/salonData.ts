@@ -53,12 +53,12 @@ export const SALON_INFO = {
 } as const;
 
 export const HERO_IMAGE = {
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrAyDL6aF23we1Or2Pt4f-d7nhonA0rROLZT286w9_OIppoeeDFYoSkY_lt9-irva-yB5uGtip_r3Ah2oilpF6KTgkzNm7gXsaW6XhkAcKxms5B_OiHahZGG-YeRO6p2woXrjOCZ6Lms5ortNLXfV2_bJzDSJYI0KUQi5W30TxekLG9k87Q3oa8acclWnYq0XQ1ntVTyknYty5CWhuR8ZYOE1AisYcc92Wloz18g2-6E5TQzGFE',
+  src: '/src/assets/images/hero_salon_model_1797509306557.jpg',
   alt: 'Luxury beauty salon model showcasing luminous makeup and glossy styled hair at Rania Khan Signature Salon',
 };
 
 export const ABOUT_INTERIOR_IMAGE = {
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrBbpV9udm_87rWGxLf86_7xHWMu7fBX7yWTx876dg6gEzLglZKR7T4fQNb1gx68TvVRqLmN70e9-f3vGz14eSyOudynFegUAUyjS1lAkpW_pf2YjmRD9daisnEr_G2iEtlETCI-2yOgkVJuhktvade4bO-cEx8cW9Kgnrp2FXhQpRo3xUmDgJ4_GRSEHr4W_mcVLTwMTmygJzRl97Sc0UxObqFvVedfFiXk5-7xmQBMb6nKeuQShAw1eQ',
+  src: '/src/assets/images/about_salon_interior_1797509307530.jpg',
   alt: 'Luxury interior of Rania Khan Signature Salon with gold-framed mirrors and marble floors',
 };
 
@@ -85,8 +85,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'Hair Care & Styling',
     category: 'women',
     icon: 'content_cut',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDW-vICRRGOG0zWKieuIU86RkY0NNLf2JYdh-VpxxP1GGhy0OYYtkqCbkpZmZyfxAOpfLnOUm7SsnxzYgwOviN2wOyNvD1pqgJiCY0a4Yzn3dbr0-s4rFobGeKgguTGwgrABXCuoMEmglUEvXvb5Ox7jQIacBGvmxzsaEHKWiMGraRMZ2FjfvNYLnLytKGfnUE1lYAlJqQvAc18SyAM2xqW8U8qgfIdE52BsvmSYiG_2nHeNZwMSw',
+    image: '/src/assets/images/service_hair_care_1797509306877.jpg',
     alt: 'Hair Care and Styling',
     duration: '60 – 120 mins',
     highlights: ['Signature Cut & Blowout', 'Keratin & Hair Glossing', 'Balayage & Custom Color'],
@@ -96,8 +95,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'Skin Care & Facials',
     category: 'women',
     icon: 'face_retouching_natural',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD0_oqytqqppYyGfsHYc5lHVPr8xOpA-lVzhlhav5Ntv9nhe4oDlqWOpepbAGmYp8atEw73cf1UWBtZyk6q_WmPW3XsbpnL662JAOyNV55CTlG7LlGhwnAzoNQ9U5oz33PbNwvPz-fUP8tORVaTRMG6Si3QCVNVNY_NNs6wOLbnK6JRQ15ddUI0OR9MJ3HyMCZ1xXOS1g9SBjQhyLtUX4_DbFW6e-wYS9DFjUN8RjiNrjaVwNav3w',
+    image: '/src/assets/images/service_skin_facials_1797509308922.jpg',
     alt: 'Skin Care and Facials',
     duration: '60 – 90 mins',
     highlights: ['24K Gold Radiance Facial', 'Hydra-Glow Skin Therapy', 'Deep Pore Detoxification'],
@@ -107,8 +105,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'Makeup & Bridal',
     category: 'women',
     icon: 'brush',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDmhUEkWDzEb_qu_XTMadCoxDY5y02T3NyanRZ8PaDNM5LzsbqNewp2Mg5YiNZZRwTnQs0EnOdotLjzbKOhI2b29Z_DMk7KM28gEGzy1_us4voiroCzoGN-GL_ObBFqzCI0y2UVgS97ZfFE9_ELPhLVIhtavlvR-PX4F7ZZUJjF0SPzOWv9APQ608-9Q2v9QSBiAOCeX9vRgLfrZmqXbJvIHRJvC_2ER1WbDvJJ6IOq_a5Qjf0Qk9OuGw',
+    image: '/src/assets/images/service_bridal_makeup_1797509309434.jpg',
     alt: 'Makeup and Bridal',
     duration: '90 – 180 mins',
     highlights: ['Signature Bridal Artistry', 'Party & Walima Glam', 'Bespoke Trial Consultation'],
@@ -118,8 +115,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'Nail Art & Extensions',
     category: 'women',
     icon: 'back_hand',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDKndVdsEWPUQ1k5rKy3OMrL91avh06WNUBEPoYbb9vMrz5v1XCy0wKaHd9FgmxrdYnPVt0PkilgNHYA90jiolV2979hxeVgryOT6eyJKX4u_GkMVkLa6Vj9t9VN2-337mauMxvVrNJ3ZQTp9a50o59iaNE976wgIoWr1yD28WoeGJ9g0oS3XlDe4pU6RTK6GRA3yk42glsC22y2bLWQNETQTxt3xXNQQD_kUyU2-KQgwKaQBh_wMPI',
+    image: '/src/assets/images/service_nail_art_1797509308387.jpg',
     alt: 'Nail Art and Extensions',
     duration: '45 – 90 mins',
     highlights: ['Sculpted Acrylic Extensions', 'French Gel Manicure', 'Bespoke Bridal Nail Art'],
@@ -139,8 +135,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'Professional Beauty Services',
     category: 'women',
     icon: 'auto_awesome',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBZNsxCp5x1TJyU70j3Lths2yIX1GKUaCOEewdipJrEQi22ZQWio95QwFZoKLGbD-A3WSu97OXejVm7DBMpbdalzN8Yy1tFjP0cGyfhXTM1ON5F2LUHXE3YXMPabS3a5Oc3T0qukMXHHmujjRRa87GPbqhZS7QRbz6DzwTgG_W9RyH_HUoodyWwXMhFSFNupvHOns0lhKq2u0tOklHEVpeG6tJJDrlhVgtRYQNHyE8S99XUC8n-NlafJtWkobpu3Q',
+    image: '/src/assets/images/hero_salon_model_1797509306557.jpg',
     alt: 'Professional Beauty Services',
     duration: '45 – 120 mins',
     highlights: ['Precision Brow Sculpting', 'Lash Lift & Tint', 'Full Grooming Packages'],
@@ -221,8 +216,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     label: 'Hairstyling',
     caption: 'Bridal Hairstyling & Updo',
     category: 'women',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBSHdlHr-z4xIJIbJ9T3MEnHkyaYQ6H1K2_Il68yZ316glkhjX3Kyl_X0hYa86oj1aoiW8P7WZdQ4XbPXHYP7fXMYORCVKTsl9hPDpCAVaVbK3Y557kt0x6FVgNnJcgfJOwhckVbh_XKWUsLOzQf6StiQXJR17vr3TsBWW631R2W0RGKKDyv5Dfq7EE5qpYvZ0p-azKsUcW-_A6Ic-xOdl2Am_7I_DOsxebAR6pOYCsUkx9hvGifC-coA',
+    image: '/src/assets/images/service_hair_care_1797509306877.jpg',
     alt: 'Bridal Hairstyling and Updo',
   },
   {
@@ -230,8 +224,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     label: 'Bridal Makeup',
     caption: 'Signature Bridal Makeup',
     category: 'women',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDmhUEkWDzEb_qu_XTMadCoxDY5y02T3NyanRZ8PaDNM5LzsbqNewp2Mg5YiNZZRwTnQs0EnOdotLjzbKOhI2b29Z_DMk7KM28gEGzy1_us4voiroCzoGN-GL_ObBFqzCI0y2UVgS97ZfFE9_ELPhLVIhtavlvR-PX4F7ZZUJjF0SPzOWv9APQ608-9Q2v9QSBiAOCeX9vRgLfrZmqXbJvIHRJvC_2ER1WbDvJJ6IOq_a5Qjf0Qk9OuGw',
+    image: '/src/assets/images/service_bridal_makeup_1797509309434.jpg',
     alt: 'Signature Bridal Makeup',
   },
   {
@@ -239,8 +232,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     label: 'Beauty Treatments',
     caption: 'Private Facial & Spa Suite',
     category: 'women',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCGOTO62nNJ4RM8YsO6-v5EE7BHfVP42x1FHpBbgI3oJpixorza2-lJw-jkPwa0w5SVAVlQSrrFJHBBgK0GuJw9kokV-TaDPHEmNR7I8EqV76tE9TDTTs6bWUUnreaYH8uOXqETViqPo0dzofxx2HtgyE2SU40SIwCtV4hhV9GRfmS1O5ZfYV9yPK9NxQhrZIrkS1eqwLpqpe42uPyNrlYihmh16fEWVjaXk6YEWuKUNGFuzohg6rHzcZUbKQ',
+    image: '/src/assets/images/service_skin_facials_1797509308922.jpg',
     alt: 'Private Facial and Spa Suite',
   },
   {
